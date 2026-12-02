@@ -1,0 +1,22 @@
+# Local credentials and Android distribution artifacts
+.env
+.env.*
+!.env.example
+key.properties
+local.properties
+*.jks
+*.keystore
+*.p12
+*.pem
+*.apk
+*.aab
+KEYSTORE-keep-safe/
+Ghurba-Play-Store/
+
+# Local tooling and generated dependencies
+.gradle/
+.dart_tool/
+.idea/
+*.iml
+vendor/
+node_modules/

@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- يمنع مُقلّص الموارد من حذف أصوات الأذان (يُشار إليها بالاسم وقت التشغيل) -->
+<resources xmlns:tools="http://schemas.android.com/tools"
+    tools:keep="@raw/adhan_makki,@raw/adhan_madani,@raw/adhan_afasy,@raw/adhan_nafees,@raw/adhan_zahrani,@raw/adhan_ozcan"
+    tools:shrinkMode="safe" />
