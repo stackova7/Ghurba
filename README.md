@@ -2,6 +2,8 @@
 
 [العربية](#العربية) · [English](#english) · [Google Play](https://play.google.com/store/apps/details?id=com.ghurba.app&gl=IQ)
 
+حساب المطوّر على فيسبوك · Developer on Facebook — [@Ahmeddev23](https://www.facebook.com/Ahmeddev23)
+
 <p align="center">
   <img src="docs/screenshots/1_home.png" width="28%" alt="الرئيسية ومواقيت الصلاة · Home and prayer times">
   <img src="docs/screenshots/2_quran.png" width="28%" alt="فهرس القرآن · Quran index">
