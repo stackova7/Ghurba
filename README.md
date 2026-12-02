@@ -19,6 +19,12 @@
 
 نص القرآن والتفسير وأذكار حصن المسلم مضمّنة في التطبيق. يحتاج بث التلاوات وتنزيلها أول مرة إلى اتصال بالإنترنت.
 
+### الترخيص
+
+يخضع الكود المصدري الأصلي لتطبيق غرباء ولوحة إدارته لرخصة MIT. يمكنك استخدام الكود وتعديله وتوزيعه، بما في ذلك الاستخدام التجاري، بشرط تضمين إشعار حقوق النشر ونص الإذن في جميع النسخ أو الأجزاء الجوهرية من الكود. يُقدَّم الكود دون ضمان. [نص رخصة MIT](LICENSE)
+
+تخضع مكتبات الجهات الأخرى وموادها، بما فيها بيانات المصحف والتفسير والتسجيلات الصوتية والصور، لشروط أصحاب الحقوق المعنيين.
+
 ## English
 
 **Ghurba** is an Android app for reading the Quran, listening to recitations, keeping up with daily adhkar (remembrances), and checking prayer times. Pick up a reading session where you left off or glance at the home-screen widget to see when the next prayer begins.
@@ -29,6 +35,12 @@
 - **Prayer times and Qibla** with on-device prayer calculations, selectable calculation methods, and minute adjustments for each prayer. The Android widget shows the next prayer, its time, and the Hijri date.
 
 The Quran text, tafsir, and Hisn al-Muslim are bundled with the app. Streaming a recitation or downloading it for the first time requires an internet connection.
+
+### License
+
+Ghurba’s original application and admin panel source code is licensed under the MIT License. You may use, modify, and distribute the code, including commercially, provided you include the copyright and permission notices in all copies or substantial portions of the code. The code is provided without warranty. [Full MIT License](LICENSE)
+
+Third-party libraries and content, including Quran and tafsir datasets, audio recordings, and images, remain subject to their respective rights holders’ terms.
 
 ## تشغيل أندرويد · Run on Android
 
